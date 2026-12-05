@@ -1,0 +1,80 @@
+{
+  "argv": [
+    "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex",
+    "sandbox",
+    "-C",
+    "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.workspaces/P3-T-17e21455ed3a4227322ffa01b07a5bf9/frozen-A001",
+    "-P",
+    "verifier",
+    "-c",
+    "default_permissions=\"verifier\"",
+    "-c",
+    "permissions.verifier.filesystem={\":minimal\"=\"read\", \"/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex\"=\"read\", \"/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.workspaces/P3-T-17e21455ed3a4227322ffa01b07a5bf9/frozen-A001\"=\"read\", \"/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/P3-T-17e21455ed3a4227322ffa01b07a5bf9/trusted\"=\"read\", \"/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.workspaces/P3-T-17e21455ed3a4227322ffa01b07a5bf9/scratch-2b9daa179fbedc3d560acc9b\"=\"write\"}",
+    "-c",
+    "permissions.verifier.network.enabled=false",
+    "/usr/bin/env",
+    "-i",
+    "PATH=/usr/bin:/bin",
+    "LANG=C.UTF-8",
+    "PYTHONDONTWRITEBYTECODE=1",
+    "TMPDIR=/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.workspaces/P3-T-17e21455ed3a4227322ffa01b07a5bf9/scratch-2b9daa179fbedc3d560acc9b",
+    "AUTODEV_SCRATCH=/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.workspaces/P3-T-17e21455ed3a4227322ffa01b07a5bf9/scratch-2b9daa179fbedc3d560acc9b",
+    "/usr/bin/python3",
+    "-I",
+    "-B",
+    "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/P3-T-17e21455ed3a4227322ffa01b07a5bf9/trusted/check.py"
+  ],
+  "cwd": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.workspaces/P3-T-17e21455ed3a4227322ffa01b07a5bf9/frozen-A001",
+  "env": {
+    "DBUS_SESSION_BUS_ADDRESS": "unix:path=/run/user/1000/bus",
+    "GIT_CONFIG_GLOBAL": "/dev/null",
+    "GIT_CONFIG_NOSYSTEM": "1",
+    "GIT_TERMINAL_PROMPT": "0",
+    "HOME": "/home/sqarvo",
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8",
+    "LOGNAME": "sqarvo",
+    "PATH": "/usr/bin:/bin",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "USER": "sqarvo",
+    "XDG_RUNTIME_DIR": "/run/user/1000"
+  },
+  "id": "b6fa5196091e4f1fa3eb07b56ed61229",
+  "resources": {
+    "files": {
+      "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex": {
+        "path": "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex",
+        "sha256": "fd23df981d9e8453e0ce40dd40017ea0d171bc46d78e47dde3ce793ee31d9d63"
+      }
+    },
+    "fixtures": {
+      "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/P3-T-17e21455ed3a4227322ffa01b07a5bf9/trusted": "1ad4bcc41a5ebd4c607c6a0200f3eb64cf4e4243f3792856ea11e32684078854"
+    }
+  },
+  "tools": {
+    "/home/sqarvo/work/Sqarvo-AutoDev/autodev/native_execution.py": {
+      "path": "/home/sqarvo/work/Sqarvo-AutoDev/autodev/native_execution.py",
+      "sha256": "b989022f36824932581f717515dd7c17578627163f568dceee0bd69695e3fa8f"
+    },
+    "/home/sqarvo/work/Sqarvo-AutoDev/autodev/unit_exec.py": {
+      "path": "/home/sqarvo/work/Sqarvo-AutoDev/autodev/unit_exec.py",
+      "sha256": "818260ac790ce9a45b2e59e402e977f242aac05adbc670baea0cfc5f40e6cab8"
+    },
+    "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex": {
+      "path": "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex",
+      "sha256": "fd23df981d9e8453e0ce40dd40017ea0d171bc46d78e47dde3ce793ee31d9d63"
+    },
+    "/usr/bin/busctl": {
+      "path": "/usr/bin/busctl",
+      "sha256": "df6999b51c9f774e871065ff8e7884cd1c72a3ff6b85418fe4269734f93fd60a"
+    },
+    "/usr/bin/python3": {
+      "path": "/usr/bin/python3.14",
+      "sha256": "52e0a13e60a981d8c4b6478be2ba5176f69da07948a056bf49cf6f077e30cb41"
+    },
+    "/usr/bin/systemd-run": {
+      "path": "/usr/bin/systemd-run",
+      "sha256": "6eaf6650fc3bc07ba2fb51242d9d286e56770a2abd7306678aa22050ddf9f935"
+    }
+  }
+}
