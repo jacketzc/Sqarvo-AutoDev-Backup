@@ -1,0 +1,45 @@
+{
+  "archive": "sqarvo-infra-source-0b8492768281.tar.gz",
+  "files": 96,
+  "omitted_live_configuration": [
+    "inventory/resources.json"
+  ],
+  "repository": "Sqarvo-Infra",
+  "reviewed_fixture_or_variable_matches": [
+    "database-lab/autodev-resource",
+    "database-lab/init/01-fixtures.sql",
+    "database-lab/verify.sh",
+    "provision/proxmox/dev-token.sh",
+    "provision/proxmox/qa-access.sh",
+    "provision/windows-unattend/build-seed",
+    "scripts/db-integration",
+    "tests/test_autodev_db_resource.py"
+  ],
+  "sha256": "d211e0194eadb8419ff2fd48c8b3c87249beee096b8b1274350beac0bed968eb",
+  "site_values_redacted": [
+    "README.md",
+    "docs/acceptance.md",
+    "docs/linux-closeout.md",
+    "docs/operations.md",
+    "docs/status.md",
+    "environments/linux-qa/autodev-candidate.py",
+    "environments/windows-dev/Initialize.ps1",
+    "networking/wireguard/health.sh",
+    "networking/wireguard/install-guest.sh",
+    "provision/proxmox/backup-linux-qa.sh",
+    "provision/proxmox/dev-token.sh",
+    "provision/proxmox/gpu-access.sh",
+    "provision/proxmox/gpu-hook.py",
+    "provision/proxmox/qa-access.sh",
+    "provision/proxmox/windows-file.py",
+    "provision/proxmox/windows-qa-access.sh",
+    "qa_controller/api.py",
+    "scripts/deploy-wireguard",
+    "scripts/enroll-guest",
+    "scripts/pve-ssh",
+    "scripts/sqarvo-qa",
+    "tests/test_controller.py"
+  ],
+  "source_commit": "0b8492768281744ab3763bcfe06ce99de8022127",
+  "source_tree": "04b50aef98119a6ca49f96829a4959f6f3187cb1"
+}
