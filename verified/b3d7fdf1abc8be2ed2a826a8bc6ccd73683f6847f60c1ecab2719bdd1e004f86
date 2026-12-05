@@ -1,0 +1,259 @@
+{
+  "actual_execution_sha256": "9096632fd2b5edabfa789e259d75674dde57ef38293a0e0dad8ab0bdf6c8874b",
+  "attempt_id": "A001",
+  "candidate": null,
+  "elapsed_seconds": 35.242,
+  "exit": 0,
+  "exit_invocation": "a9150522bbbd44ebb7ca6ae46ec05198",
+  "expected_execution_sha256": "9096632fd2b5edabfa789e259d75674dde57ef38293a0e0dad8ab0bdf6c8874b",
+  "observed_processes": [
+    {
+      "comm": "python3",
+      "pgrp": 2675419,
+      "pid": 2675419,
+      "start_ticks": 75402472,
+      "state": "S"
+    },
+    {
+      "comm": "codex",
+      "pgrp": 2675419,
+      "pid": 2675422,
+      "start_ticks": 75402490,
+      "state": "S"
+    },
+    {
+      "comm": "codex-code-mode",
+      "pgrp": 2675633,
+      "pid": 2675633,
+      "start_ticks": 75403300,
+      "state": "S"
+    },
+    {
+      "comm": "codex-linux-san",
+      "pgrp": 2675649,
+      "pid": 2675649,
+      "start_ticks": 75403301,
+      "state": "S"
+    },
+    {
+      "comm": "bwrap",
+      "pgrp": 2675653,
+      "pid": 2675653,
+      "start_ticks": 75403302,
+      "state": "S"
+    },
+    {
+      "comm": "codex",
+      "pgrp": 2675654,
+      "pid": 2675654,
+      "start_ticks": 75403303,
+      "state": "R"
+    },
+    {
+      "comm": "codex-linux-san",
+      "pgrp": 2675738,
+      "pid": 2675738,
+      "start_ticks": 75404163,
+      "state": "S"
+    },
+    {
+      "comm": "bwrap",
+      "pgrp": 2675742,
+      "pid": 2675742,
+      "start_ticks": 75404164,
+      "state": "S"
+    },
+    {
+      "comm": "codex",
+      "pgrp": 2675743,
+      "pid": 2675743,
+      "start_ticks": 75404164,
+      "state": "S"
+    },
+    {
+      "comm": "bash",
+      "pgrp": 2675743,
+      "pid": 2675746,
+      "start_ticks": 75404165,
+      "state": "S"
+    },
+    {
+      "comm": "codex-linux-san",
+      "pgrp": 2675801,
+      "pid": 2675801,
+      "start_ticks": 75405266,
+      "state": "S"
+    },
+    {
+      "comm": "bwrap",
+      "pgrp": 2675805,
+      "pid": 2675805,
+      "start_ticks": 75405267,
+      "state": "S"
+    },
+    {
+      "comm": "codex",
+      "pgrp": 2675806,
+      "pid": 2675806,
+      "start_ticks": 75405267,
+      "state": "S"
+    },
+    {
+      "comm": "bash",
+      "pgrp": 2675806,
+      "pid": 2675807,
+      "start_ticks": 75405268,
+      "state": "S"
+    },
+    {
+      "comm": "python3",
+      "pgrp": 2675806,
+      "pid": 2675808,
+      "start_ticks": 75405268,
+      "state": "R"
+    }
+  ],
+  "operation": "0d1c205282994978bad0073135fcf77c",
+  "output_files": {
+    "stderr": {
+      "sha256": "1aa26269eb1cc57f86b235a03cda53c004edb5b1e9fc99d4da4f00843293d721",
+      "size": 39
+    },
+    "stdout": {
+      "sha256": "65c3b46194e4510f22108fe38420b803b584456dcbc0f65126c39bf31450e34b",
+      "size": 11468
+    }
+  },
+  "permission_sha256": "0465e9286342ba4c1215c71e7670d42637823ffe15cc7ab07ee982f30d658460",
+  "protocol": {
+    "completed_commands": [
+      {
+        "command": "/bin/bash -c \"pwd && git status --short && rg --files --hidden -g '\"'!.git'\"' -g '\"'!**/.git/**'\"' && ls -a\"",
+        "exit_code": 127,
+        "id": "item_1"
+      },
+      {
+        "command": "/bin/bash -c 'ls -la && git ls-files && git diff -- payload.py old_name.py obsolete.py && cat helper.py renamed.py && git log -4 --oneline'",
+        "exit_code": 0,
+        "id": "item_2"
+      },
+      {
+        "command": "/bin/bash -c \"export PYTHONDONTWRITEBYTECODE=1\npython -m unittest discover -v &&\npython - <<'PY'\nimport subprocess\nimport unittest\nfrom pathlib import Path\nfrom unittest.mock import patch\n\nimport helper\nimport payload\n\nclass PayloadTest(unittest.TestCase):\n    def test_label(self):\n        self.assertEqual(helper.value(), \\\"offsite\\\")\n        self.assertEqual(payload.label(), \\\"OFFSITE\\\")\n        with patch(\\\"payload.value\\\", return_value=\\\"mixedCase\\\"):\n            self.assertEqual(payload.label(), \\\"MIXEDCASE\\\")\n\n    def test_fixtures(self):\n        original = subprocess.check_output([\\\"git\\\", \\\"show\\\", \\\"HEAD:old_name.py\\\"])\n        self.assertEqual(Path(\\\"renamed.py\\\").read_bytes(), original)\n        self.assertFalse(Path(\\\"old_name.py\\\").exists())\n        self.assertFalse(Path(\\\"obsol",
+        "exit_code": 0,
+        "id": "item_4"
+      },
+      {
+        "command": "/bin/bash -c \"set -e\nexport PYTHONDONTWRITEBYTECODE=1\npython3 -m unittest discover -v\npython3 - <<'PY'\nimport subprocess\nimport unittest\nfrom pathlib import Path\nfrom unittest.mock import patch\n\nimport helper\nimport payload\n\nclass PayloadTest(unittest.TestCase):\n    def test_label(self):\n        self.assertEqual(helper.value(), \\\"offsite\\\")\n        self.assertEqual(payload.label(), \\\"OFFSITE\\\")\n        with patch(\\\"payload.value\\\", return_value=\\\"mixedCase\\\"):\n            self.assertEqual(payload.label(), \\\"MIXEDCASE\\\")\n\n    def test_fixtures(self):\n        original = subprocess.check_output([\\\"git\\\", \\\"show\\\", \\\"HEAD:old_name.py\\\"])\n        self.assertEqual(Path(\\\"renamed.py\\\").read_bytes(), original)\n        self.assertFalse(Path(\\\"old_name.py\\\").exists())\n        self.assertFalse(Path(\\",
+        "exit_code": 5,
+        "id": "item_5"
+      },
+      {
+        "command": "/bin/bash -c \"set -e\nPYTHONDONTWRITEBYTECODE=1 python3 - <<'PY'\nimport subprocess\nimport unittest\nfrom pathlib import Path\nfrom unittest.mock import patch\nimport helper\nimport payload\n\nclass PayloadTest(unittest.TestCase):\n    def test_label(self):\n        self.assertEqual(helper.value(), \\\"offsite\\\")\n        self.assertEqual(payload.label(), \\\"OFFSITE\\\")\n        with patch(\\\"payload.value\\\", return_value=\\\"mixedCase\\\"):\n            self.assertEqual(payload.label(), \\\"MIXEDCASE\\\")\n\n    def test_fixtures(self):\n        original = subprocess.check_output([\\\"git\\\", \\\"show\\\", \\\"HEAD:old_name.py\\\"])\n        self.assertEqual(Path(\\\"renamed.py\\\").read_bytes(), original)\n        self.assertFalse(Path(\\\"old_name.py\\\").exists())\n        self.assertFalse(Path(\\\"obsolete.py\\\").exists())\n\nunittest.main",
+        "exit_code": 0,
+        "id": "item_6"
+      }
+    ],
+    "counts": {
+      "item.completed": 8,
+      "item.started": 6,
+      "thread.started": 1,
+      "turn.completed": 1,
+      "turn.started": 1
+    },
+    "errors": [],
+    "file_changes": [
+      {
+        "changes": [
+          {
+            "kind": "update",
+            "path": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.workspaces/P3-T-17e21455ed3a4227322ffa01b07a5bf9/worker/payload.py"
+          }
+        ],
+        "event": "item.started",
+        "status": "in_progress"
+      },
+      {
+        "changes": [
+          {
+            "kind": "update",
+            "path": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.workspaces/P3-T-17e21455ed3a4227322ffa01b07a5bf9/worker/payload.py"
+          }
+        ],
+        "event": "item.completed",
+        "status": "completed"
+      }
+    ],
+    "invalid_lines": [],
+    "session_uuid": "01a24441-d2bc-7d63-857e-12e0d3a915eb",
+    "terminal_sequence": [
+      "thread.started",
+      "turn.started",
+      "turn.completed"
+    ],
+    "usage": [
+      {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 74240,
+        "input_tokens": 85321,
+        "output_tokens": 935,
+        "reasoning_output_tokens": 0
+      }
+    ]
+  },
+  "reaped": true,
+  "remaining": [],
+  "repository_identity": {
+    "base_commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+    "base_tree": "0beb3a878e56a9785784491aaece6291fea05875",
+    "capabilities": {},
+    "contract_sha256": "7eba68350007ac3605731f8f074313a59078393d9b42b91f27fa29290dbafe9c",
+    "input_bundle": {
+      "sha256": "757c0d081cc75f7638c058224587804330f23e32c6273d8c963070252ae279b6",
+      "shallow_sha256": null
+    },
+    "kind": "child",
+    "policy_digest": "43d24717d8345e311bb44134a03a4cebe60710d7fbbe9fbcaec5f3dec140daa3",
+    "policy_id": "isolated-experiment",
+    "project_id": "VM900-Recovery-Drill-Continue",
+    "project_type": "synthetic",
+    "registration_sha256": "8b26bf19585c6a3e031685b009f82d5f131b38a76a515f15c30245404de1d164",
+    "repository_id": "fixture-continue",
+    "run_id": "P3-T-17e21455ed3a4227322ffa01b07a5bf9",
+    "source": {
+      "bundle": {
+        "sha256": "40fd81f999fe63ae7fb16338b9dbcf251b8ba49bda5ac35c80dcd15cd54c3e49",
+        "shallow_sha256": null
+      },
+      "commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+      "tree": "0beb3a878e56a9785784491aaece6291fea05875"
+    },
+    "task_id": "T1",
+    "trust_domain": "experiment",
+    "version": 1
+  },
+  "status": "OK",
+  "stderr_path": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/P3-T-17e21455ed3a4227322ffa01b07a5bf9/operations/0d1c205282994978bad0073135fcf77c/stderr",
+  "stdout_path": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/P3-T-17e21455ed3a4227322ffa01b07a5bf9/operations/0d1c205282994978bad0073135fcf77c/stdout",
+  "stdout_sha256": "65c3b46194e4510f22108fe38420b803b584456dcbc0f65126c39bf31450e34b",
+  "systemd": {
+    "cgroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/autodev-p2-0d1c205282994978bad0073135fcf77c.service",
+    "members": [],
+    "populated": false,
+    "state": {
+      "ActiveExitTimestampMonotonic": "0",
+      "ActiveState": "inactive",
+      "ControlGroup": "",
+      "Description": "autodev-p2-0d1c205282994978bad0073135fcf77c.service",
+      "ExecMainCode": "0",
+      "ExecMainStartTimestampMonotonic": "0",
+      "ExecMainStatus": "0",
+      "InvocationID": "",
+      "LoadState": "not-found",
+      "MainPID": "0",
+      "Result": "success"
+    }
+  },
+  "trigger": null,
+  "unit": "autodev-p2-0d1c205282994978bad0073135fcf77c.service",
+  "working_directory": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.workspaces/P3-T-17e21455ed3a4227322ffa01b07a5bf9/worker"
+}

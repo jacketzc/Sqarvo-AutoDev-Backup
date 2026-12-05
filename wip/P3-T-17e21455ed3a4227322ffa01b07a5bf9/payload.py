@@ -1,4 +1,4 @@
 from helper import value
 
 def label():
-    return value()
+    return value().upper()
