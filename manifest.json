@@ -1,5 +1,5 @@
 {
-  "captured_at": 1796441609.3158717,
+  "captured_at": 1796441616.9729223,
   "omitted_logs": {
     "P3-T-17e21455ed3a4227322ffa01b07a5bf9": [
       "operations/0d1c205282994978bad0073135fcf77c/stderr",
@@ -25,10 +25,11 @@
     },
     "P3-S-91fd5cba5433c17f419363a6": {
       "base": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
-      "development_base": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+      "development_base": "aa4dad00ab66124778bf27eb7929f11c5c232fff",
       "directory": ".projects/VM900-Recovery-Drill-Continue",
       "frozen": {
-        "snapshot-34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d"
+        "snapshot-34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+        "snapshot-aa4dad00ab66124778bf27eb7929f11c5c232fff": "aa4dad00ab66124778bf27eb7929f11c5c232fff"
       },
       "kind": "project",
       "project": "VM900-Recovery-Drill-Continue",
