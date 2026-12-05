@@ -1,0 +1,40 @@
+{
+  "acceptance_checks": [
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-B",
+        "{trusted}/check.py"
+      ],
+      "expected_stdout": "PASS\n",
+      "id": "behavior",
+      "kind": "assert",
+      "timeout_seconds": 30
+    }
+  ],
+  "allowed_paths": [
+    "payload.py",
+    "helper.py",
+    "renamed.py",
+    "old_name.py",
+    "obsolete.py"
+  ],
+  "base_commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+  "git_policy": {
+    "local_final_commit": true
+  },
+  "max_agent_calls": 4,
+  "max_reworks": 1,
+  "max_run_seconds": 180,
+  "max_task_active_seconds": 300,
+  "model_settings": {},
+  "repository_id": "fixture-continue",
+  "requirements": [
+    "R1: Use helper.py to supply the string offsite and have payload.label return it in uppercase. Keep the contents of old_name.py in renamed.py without changing its label, remove old_name.py and obsolete.py, and leave all source changes uncommitted for controller verification.",
+    "Task deliverables: helper.py supplies the lowercase string offsite., Calling payload.label() without arguments returns OFFSITE using the value supplied by helper.py., renamed.py has the exact original contents of old_name.py, including its LABEL value., old_name.py and obsolete.py are absent, and all source changes are uncommitted for controller verification.. Goal: In one reviewable change, add helper.py as the source of the string offsite and update the existing zero-argument payload.label() to uppercase the supplied value. Move old_name.py to renamed.py with its contents intact, remove obsolete.py, and leave the source changes uncommitted.. Project VM900-Recovery-Drill-Continue; required integrated dependencies: none."
+  ],
+  "reviewer_policy": "Check actual code and declared deliverables against the requirement scope.",
+  "task_id": "T1",
+  "title": "Update the payload label and fixture files"
+}

@@ -1,5 +1,5 @@
 {
-  "captured_at": 1796441308.4683142,
+  "captured_at": 1796441318.797694,
   "omitted_logs": {
     "P3-S-5fc717902903f7b2e3b1249b": [
       "operations/b131a7f571e44bf1818531b87cede332/stderr",
@@ -35,6 +35,10 @@
       "kind": "project",
       "project": "VM900-Recovery-Drill-Continue",
       "workspace": ".projects/VM900-Recovery-Drill-Continue/repo"
+    },
+    "P3-T-17e21455ed3a4227322ffa01b07a5bf9": {
+      "directory": "P3-T-17e21455ed3a4227322ffa01b07a5bf9",
+      "kind": "child"
     }
   },
   "version": 1
