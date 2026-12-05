@@ -1,0 +1,31 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "task_id": {"type": "string"},
+    "attempt_id": {"type": "string"},
+    "candidate_commit": {"type": "string"},
+    "candidate_tree": {"type": "string"},
+    "verdict": {"type": "string", "enum": ["APPROVE", "CHANGES_REQUIRED", "BLOCKED", "REJECT"]},
+    "requirements_covered": {"type": "array", "items": {"type": "string"}},
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string"},
+          "severity": {"type": "string", "enum": ["LOW", "MEDIUM", "HIGH", "CRITICAL"]},
+          "file": {"type": "string"},
+          "line": {"type": "integer"},
+          "description": {"type": "string"},
+          "required_action": {"type": "string"}
+        },
+        "required": ["id", "severity", "file", "line", "description", "required_action"]
+      }
+    },
+    "summary": {"type": "string"}
+  },
+  "required": ["task_id", "attempt_id", "candidate_commit", "candidate_tree", "verdict",
+               "requirements_covered", "findings", "summary"]
+}

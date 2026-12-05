@@ -1,9 +1,11 @@
 {
-  "captured_at": 1796441563.3979204,
+  "captured_at": 1796441609.3158717,
   "omitted_logs": {
     "P3-T-17e21455ed3a4227322ffa01b07a5bf9": [
       "operations/0d1c205282994978bad0073135fcf77c/stderr",
       "operations/0d1c205282994978bad0073135fcf77c/stdout",
+      "operations/5407fbb39bf443b892b13a32f2dc50e5/stderr",
+      "operations/5407fbb39bf443b892b13a32f2dc50e5/stdout",
       "operations/b6fa5196091e4f1fa3eb07b56ed61229/stderr",
       "operations/b6fa5196091e4f1fa3eb07b56ed61229/stdout"
     ]
@@ -43,7 +45,7 @@
         "frozen-A001": "aa4dad00ab66124778bf27eb7929f11c5c232fff"
       },
       "kind": "child",
-      "phase": "REVIEW",
+      "phase": "FINAL",
       "project": "VM900-Recovery-Drill-Continue",
       "task": "T1",
       "worker_uuid": "01a24441-d2bc-7d63-857e-12e0d3a915eb",
