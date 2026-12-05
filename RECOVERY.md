@@ -1,0 +1,1 @@
+This is the tracked AutoDev source snapshot identified in SOURCE.json. Verify the archive and each extracted file. See docs/GITHUB-RECOVERY.md within the archive. Use the recorded Codex version and restore controller enrollment and credentials independently.

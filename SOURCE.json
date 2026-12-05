@@ -1,0 +1,15 @@
+{
+  "archive": "sqarvo-autodev-source-814d0a138d1c.tar.gz",
+  "files": 103,
+  "omitted_live_configuration": [],
+  "repository": "Sqarvo-AutoDev",
+  "reviewed_fixture_or_variable_matches": [
+    "autodev/db_runtime/check.py",
+    "tests/test_checkpoint.py",
+    "tests/test_repository_authority.py"
+  ],
+  "sha256": "9a6e0ab50c5d1273a4fb450cf6c93fe6395b2bc9034e96029e3674634bb677a8",
+  "site_values_redacted": [],
+  "source_commit": "814d0a138d1cca8096e9a367b38fdbd5cb5a9a92",
+  "source_tree": "a5c3858861af96c375b0dde9610d0571e7850b56"
+}
