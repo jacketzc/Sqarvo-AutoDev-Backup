@@ -1,11 +1,18 @@
 {
-  "captured_at": 1796441099.15937,
+  "captured_at": 1796441117.8320308,
   "omitted_logs": {},
   "root": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs",
   "runs": {
     "P3-S-5fc717902903f7b2e3b1249b": {
+      "base": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+      "development_base": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
       "directory": ".projects/VM900-Recovery-Drill",
-      "kind": "project"
+      "frozen": {
+        "snapshot-34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d"
+      },
+      "kind": "project",
+      "project": "VM900-Recovery-Drill",
+      "workspace": ".projects/VM900-Recovery-Drill/repo"
     }
   },
   "version": 1
