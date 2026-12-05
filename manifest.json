@@ -1,7 +1,9 @@
 {
-  "captured_at": 1796441648.6957512,
+  "captured_at": 1796441696.8227913,
   "omitted_logs": {
     "P3-S-91fd5cba5433c17f419363a6": [
+      "operations/208e56d5bf7747a3a0aaffb95219e58b/stderr",
+      "operations/208e56d5bf7747a3a0aaffb95219e58b/stdout",
       "operations/f8fc670731974428b40ae95d4cfb30d9/stderr",
       "operations/f8fc670731974428b40ae95d4cfb30d9/stdout"
     ],

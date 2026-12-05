@@ -1,0 +1,317 @@
+{
+  "budget": {
+    "active_seconds": 330.404,
+    "agent_calls": 5,
+    "agent_seconds": 126.547,
+    "integrated": 1,
+    "missing_usage_calls": {
+      "cache_write_input_tokens": 1,
+      "cached_input_tokens": 1,
+      "input_tokens": 1,
+      "output_tokens": 1,
+      "reasoning_output_tokens": 1
+    },
+    "replans": 0,
+    "reported_usage": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 236416,
+      "input_tokens": 297799,
+      "output_tokens": 3198,
+      "reasoning_output_tokens": 70
+    },
+    "reworks": 0,
+    "roles": {
+      "final_reviewer": 1,
+      "manager": 1,
+      "reviewer": 1,
+      "worker": 2
+    },
+    "tasks": 1,
+    "waiting_seconds": 20.592
+  },
+  "candidate": {
+    "attempt_id": "final-1",
+    "base_commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+    "candidate_commit": "aa4dad00ab66124778bf27eb7929f11c5c232fff",
+    "candidate_sha256": "6e629a6d2b26f194a709f125d2020925c7f64ead335589d1c306db4123b36c04",
+    "candidate_tree": "2fbb5fe911c9fd8b9ba8f9597cb14ded57e677b8",
+    "contract_sha256": "d5784c0738769caaec6f26f30b55085886429bd72f13ccf2ad0c46e88222ea6a",
+    "deleted_files": [
+      "obsolete.py",
+      "old_name.py"
+    ],
+    "files": {
+      "helper.py": {
+        "mode": "100644",
+        "sha256": "570956d3bb88c5978e70619e3d495a8bfc5912726849df2391073690f0845674"
+      },
+      "payload.py": {
+        "mode": "100644",
+        "sha256": "760c00452feb4eaeee68a670a1c9dc1f24fbf193165282e492c6e6ef6a2d3366"
+      },
+      "renamed.py": {
+        "mode": "100644",
+        "sha256": "05e2326c701af1cfa7be848cf52d13fd8737958871b52c8691fb6144b52cefd7"
+      }
+    },
+    "patch_sha256": "6c2af874ee0d8ccbe36d0b327e7e97be73e3817219e4032a5d8287ef339d055e",
+    "repository_identity": {
+      "base_commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+      "base_tree": "0beb3a878e56a9785784491aaece6291fea05875",
+      "capabilities": {},
+      "contract_sha256": "d5784c0738769caaec6f26f30b55085886429bd72f13ccf2ad0c46e88222ea6a",
+      "kind": "project",
+      "policy_digest": "43d24717d8345e311bb44134a03a4cebe60710d7fbbe9fbcaec5f3dec140daa3",
+      "policy_id": "isolated-experiment",
+      "project_id": "VM900-Recovery-Drill-Continue",
+      "project_type": "synthetic",
+      "registration_sha256": "8b26bf19585c6a3e031685b009f82d5f131b38a76a515f15c30245404de1d164",
+      "repository_id": "fixture-continue",
+      "run_id": "P3-S-91fd5cba5433c17f419363a6",
+      "source": {
+        "bundle": {
+          "sha256": "40fd81f999fe63ae7fb16338b9dbcf251b8ba49bda5ac35c80dcd15cd54c3e49",
+          "shallow_sha256": null
+        },
+        "commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+        "tree": "0beb3a878e56a9785784491aaece6291fea05875"
+      },
+      "task_id": null,
+      "trust_domain": "experiment",
+      "version": 1
+    },
+    "snapshot": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill-Continue/repo/snapshot-aa4dad00ab66124778bf27eb7929f11c5c232fff",
+    "task_id": "VM900-Recovery-Drill-Continue"
+  },
+  "contract_sha256": "d5784c0738769caaec6f26f30b55085886429bd72f13ccf2ad0c46e88222ea6a",
+  "plan_sha256": "56bba05b2486b970fc9c75fd7fd3358db0c32259da3bac5d457a1096efe0b14b",
+  "project_id": "VM900-Recovery-Drill-Continue",
+  "ref": "refs/heads/autodev-project/VM900-Recovery-Drill-Continue",
+  "reviewer": {
+    "candidate_sha256": "6e629a6d2b26f194a709f125d2020925c7f64ead335589d1c306db4123b36c04",
+    "repository_identity": {
+      "base_commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+      "base_tree": "0beb3a878e56a9785784491aaece6291fea05875",
+      "capabilities": {},
+      "contract_sha256": "d5784c0738769caaec6f26f30b55085886429bd72f13ccf2ad0c46e88222ea6a",
+      "kind": "project",
+      "policy_digest": "43d24717d8345e311bb44134a03a4cebe60710d7fbbe9fbcaec5f3dec140daa3",
+      "policy_id": "isolated-experiment",
+      "project_id": "VM900-Recovery-Drill-Continue",
+      "project_type": "synthetic",
+      "registration_sha256": "8b26bf19585c6a3e031685b009f82d5f131b38a76a515f15c30245404de1d164",
+      "repository_id": "fixture-continue",
+      "run_id": "P3-S-91fd5cba5433c17f419363a6",
+      "source": {
+        "bundle": {
+          "sha256": "40fd81f999fe63ae7fb16338b9dbcf251b8ba49bda5ac35c80dcd15cd54c3e49",
+          "shallow_sha256": null
+        },
+        "commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+        "tree": "0beb3a878e56a9785784491aaece6291fea05875"
+      },
+      "task_id": null,
+      "trust_domain": "experiment",
+      "version": 1
+    },
+    "result": {
+      "attempt_id": "final-1",
+      "candidate_commit": "aa4dad00ab66124778bf27eb7929f11c5c232fff",
+      "candidate_tree": "2fbb5fe911c9fd8b9ba8f9597cb14ded57e677b8",
+      "findings": [],
+      "requirements_covered": [
+        "R1"
+      ],
+      "summary": "Independent Python checks confirmed that helper.py supplies offsite and the zero-argument payload.label() uppercases the supplied value. Git confirmed that renamed.py is byte-for-byte identical to the original old_name.py and that old_name.py and obsolete.py are absent from the candidate. The controller reported a passing behavior check. The controller-frozen commit served as the review artifact for the requested uncommitted change, and the snapshot contains no separate CLI or test files.",
+      "task_id": "VM900-Recovery-Drill-Continue",
+      "verdict": "APPROVE"
+    },
+    "session_uuid": "01a24444-4ce9-79e3-aafb-b234bb184c0a"
+  },
+  "tasks": [
+    {
+      "integration": {
+        "bundle": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/P3-T-17e21455ed3a4227322ffa01b07a5bf9/final.bundle",
+        "bundle_ref": "refs/autodev/final/T1",
+        "candidate": "aa4dad00ab66124778bf27eb7929f11c5c232fff",
+        "child": "P3-T-17e21455ed3a4227322ffa01b07a5bf9",
+        "commit": "aa4dad00ab66124778bf27eb7929f11c5c232fff",
+        "old": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+        "old_tree": "0beb3a878e56a9785784491aaece6291fea05875",
+        "repository_identity": {
+          "base_commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+          "base_tree": "0beb3a878e56a9785784491aaece6291fea05875",
+          "capabilities": {},
+          "contract_sha256": "7eba68350007ac3605731f8f074313a59078393d9b42b91f27fa29290dbafe9c",
+          "input_bundle": {
+            "sha256": "757c0d081cc75f7638c058224587804330f23e32c6273d8c963070252ae279b6",
+            "shallow_sha256": null
+          },
+          "kind": "child",
+          "policy_digest": "43d24717d8345e311bb44134a03a4cebe60710d7fbbe9fbcaec5f3dec140daa3",
+          "policy_id": "isolated-experiment",
+          "project_id": "VM900-Recovery-Drill-Continue",
+          "project_type": "synthetic",
+          "registration_sha256": "8b26bf19585c6a3e031685b009f82d5f131b38a76a515f15c30245404de1d164",
+          "repository_id": "fixture-continue",
+          "run_id": "P3-T-17e21455ed3a4227322ffa01b07a5bf9",
+          "source": {
+            "bundle": {
+              "sha256": "40fd81f999fe63ae7fb16338b9dbcf251b8ba49bda5ac35c80dcd15cd54c3e49",
+              "shallow_sha256": null
+            },
+            "commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+            "tree": "0beb3a878e56a9785784491aaece6291fea05875"
+          },
+          "task_id": "T1",
+          "trust_domain": "experiment",
+          "version": 1
+        },
+        "snapshot": {
+          "attempt_id": "integration-T1",
+          "base_commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+          "candidate_commit": "aa4dad00ab66124778bf27eb7929f11c5c232fff",
+          "candidate_sha256": "97c888516fd10e9830d1dafdd6b7ac1933e9924b0c67e6ff796d891408202731",
+          "candidate_tree": "2fbb5fe911c9fd8b9ba8f9597cb14ded57e677b8",
+          "contract_sha256": "d5784c0738769caaec6f26f30b55085886429bd72f13ccf2ad0c46e88222ea6a",
+          "deleted_files": [
+            "obsolete.py",
+            "old_name.py"
+          ],
+          "files": {
+            "helper.py": {
+              "mode": "100644",
+              "sha256": "570956d3bb88c5978e70619e3d495a8bfc5912726849df2391073690f0845674"
+            },
+            "payload.py": {
+              "mode": "100644",
+              "sha256": "760c00452feb4eaeee68a670a1c9dc1f24fbf193165282e492c6e6ef6a2d3366"
+            },
+            "renamed.py": {
+              "mode": "100644",
+              "sha256": "05e2326c701af1cfa7be848cf52d13fd8737958871b52c8691fb6144b52cefd7"
+            }
+          },
+          "patch_sha256": "6c2af874ee0d8ccbe36d0b327e7e97be73e3817219e4032a5d8287ef339d055e",
+          "repository_identity": {
+            "base_commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+            "base_tree": "0beb3a878e56a9785784491aaece6291fea05875",
+            "capabilities": {},
+            "contract_sha256": "d5784c0738769caaec6f26f30b55085886429bd72f13ccf2ad0c46e88222ea6a",
+            "kind": "project",
+            "policy_digest": "43d24717d8345e311bb44134a03a4cebe60710d7fbbe9fbcaec5f3dec140daa3",
+            "policy_id": "isolated-experiment",
+            "project_id": "VM900-Recovery-Drill-Continue",
+            "project_type": "synthetic",
+            "registration_sha256": "8b26bf19585c6a3e031685b009f82d5f131b38a76a515f15c30245404de1d164",
+            "repository_id": "fixture-continue",
+            "run_id": "P3-S-91fd5cba5433c17f419363a6",
+            "source": {
+              "bundle": {
+                "sha256": "40fd81f999fe63ae7fb16338b9dbcf251b8ba49bda5ac35c80dcd15cd54c3e49",
+                "shallow_sha256": null
+              },
+              "commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+              "tree": "0beb3a878e56a9785784491aaece6291fea05875"
+            },
+            "task_id": null,
+            "trust_domain": "experiment",
+            "version": 1
+          },
+          "snapshot": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill-Continue/repo/snapshot-aa4dad00ab66124778bf27eb7929f11c5c232fff",
+          "task_id": "T1"
+        },
+        "tree": "2fbb5fe911c9fd8b9ba8f9597cb14ded57e677b8",
+        "verification_sha256": "5480619d016a00ba649b4afcf30af15489d9468a01c3a867c57da6d26e76f9d5"
+      },
+      "plan_version": 1,
+      "project_id": "VM900-Recovery-Drill-Continue",
+      "run_id": "P3-T-17e21455ed3a4227322ffa01b07a5bf9",
+      "spec": {
+        "acceptance_policy_ids": [
+          "behavior"
+        ],
+        "allowed_paths": [
+          "payload.py",
+          "helper.py",
+          "renamed.py",
+          "old_name.py",
+          "obsolete.py"
+        ],
+        "deliverables": [
+          "helper.py supplies the lowercase string offsite.",
+          "Calling payload.label() without arguments returns OFFSITE using the value supplied by helper.py.",
+          "renamed.py has the exact original contents of old_name.py, including its LABEL value.",
+          "old_name.py and obsolete.py are absent, and all source changes are uncommitted for controller verification."
+        ],
+        "dependencies": [],
+        "description": "In one reviewable change, add helper.py as the source of the string offsite and update the existing zero-argument payload.label() to uppercase the supplied value. Move old_name.py to renamed.py with its contents intact, remove obsolete.py, and leave the source changes uncommitted.",
+        "max_active_seconds": 300,
+        "max_agent_calls": 4,
+        "max_reworks": 1,
+        "requirement_ids": [
+          "R1"
+        ],
+        "task_id": "T1",
+        "title": "Update the payload label and fixture files"
+      },
+      "state": "INTEGRATED",
+      "task_id": "T1"
+    }
+  ],
+  "verifier": {
+    "attempt_id": "final-1",
+    "candidate_commit": "aa4dad00ab66124778bf27eb7929f11c5c232fff",
+    "candidate_sha256": "6e629a6d2b26f194a709f125d2020925c7f64ead335589d1c306db4123b36c04",
+    "candidate_tree": "2fbb5fe911c9fd8b9ba8f9597cb14ded57e677b8",
+    "checks": [
+      {
+        "argv": [
+          "/usr/bin/python3",
+          "-I",
+          "-B",
+          "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill-Continue/trusted/check.py"
+        ],
+        "elapsed_seconds": 0.257,
+        "exit": 0,
+        "id": "behavior",
+        "kind": "assert",
+        "outcome": "PASS",
+        "reaped": true,
+        "requires_stdout_evidence": true,
+        "runner_status": "OK",
+        "stdout_evidence_matches": true,
+        "stdout_sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+        "unit": "autodev-p2-f8fc670731974428b40ae95d4cfb30d9.service"
+      }
+    ],
+    "contract_sha256": "d5784c0738769caaec6f26f30b55085886429bd72f13ccf2ad0c46e88222ea6a",
+    "outcome": "PASS",
+    "repository_identity": {
+      "base_commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+      "base_tree": "0beb3a878e56a9785784491aaece6291fea05875",
+      "capabilities": {},
+      "contract_sha256": "d5784c0738769caaec6f26f30b55085886429bd72f13ccf2ad0c46e88222ea6a",
+      "kind": "project",
+      "policy_digest": "43d24717d8345e311bb44134a03a4cebe60710d7fbbe9fbcaec5f3dec140daa3",
+      "policy_id": "isolated-experiment",
+      "project_id": "VM900-Recovery-Drill-Continue",
+      "project_type": "synthetic",
+      "registration_sha256": "8b26bf19585c6a3e031685b009f82d5f131b38a76a515f15c30245404de1d164",
+      "repository_id": "fixture-continue",
+      "run_id": "P3-S-91fd5cba5433c17f419363a6",
+      "source": {
+        "bundle": {
+          "sha256": "40fd81f999fe63ae7fb16338b9dbcf251b8ba49bda5ac35c80dcd15cd54c3e49",
+          "shallow_sha256": null
+        },
+        "commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+        "tree": "0beb3a878e56a9785784491aaece6291fea05875"
+      },
+      "task_id": null,
+      "trust_domain": "experiment",
+      "version": 1
+    },
+    "task_id": "VM900-Recovery-Drill-Continue"
+  }
+}
