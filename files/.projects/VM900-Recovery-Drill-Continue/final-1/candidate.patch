@@ -1,0 +1,29 @@
+diff --git a/helper.py b/helper.py
+new file mode 100644
+index 0000000..ec40f75
+--- /dev/null
++++ b/helper.py
+@@ -0,0 +1,2 @@
++def value():
++    return "offsite"
+diff --git a/obsolete.py b/obsolete.py
+deleted file mode 100644
+index e48a423..0000000
+--- a/obsolete.py
++++ /dev/null
+@@ -1 +0,0 @@
+-LABEL = "remove this module"
+diff --git a/payload.py b/payload.py
+index f389484..cedeb37 100644
+--- a/payload.py
++++ b/payload.py
+@@ -1,2 +1,4 @@
++from helper import value
++
+ def label():
+-    return "baseline"
++    return value().upper()
+diff --git a/old_name.py b/renamed.py
+similarity index 100%
+rename from old_name.py
+rename to renamed.py

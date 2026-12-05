@@ -1,0 +1,279 @@
+{
+  "capture_errors": [],
+  "elapsed_seconds": 0.257,
+  "exit": 0,
+  "files": {
+    "stderr": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    "stdout": {
+      "sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+      "size": 5
+    }
+  },
+  "invocation": "fbd03550b96d48ad9d6358ddc9dbde5f",
+  "lock_held": null,
+  "observed_database": null,
+  "observed_inputs": {
+    "resources": {
+      "files": {
+        "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex": {
+          "path": "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex",
+          "sha256": "fd23df981d9e8453e0ce40dd40017ea0d171bc46d78e47dde3ce793ee31d9d63"
+        }
+      },
+      "fixtures": {
+        "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill-Continue/trusted": "1ad4bcc41a5ebd4c607c6a0200f3eb64cf4e4243f3792856ea11e32684078854"
+      }
+    },
+    "stamps": {
+      "/": [
+        2049,
+        2
+      ],
+      "/home": [
+        2049,
+        1689
+      ],
+      "/home/sqarvo": [
+        2049,
+        250881
+      ],
+      "/home/sqarvo/work": [
+        2049,
+        538200
+      ],
+      "/home/sqarvo/work/Sqarvo-AutoDev": [
+        2049,
+        2258007
+      ],
+      "/home/sqarvo/work/Sqarvo-AutoDev/autodev": [
+        2049,
+        2301063
+      ],
+      "/home/sqarvo/work/Sqarvo-AutoDev/autodev/native_execution.py": [
+        [
+          2049,
+          2310876,
+          14821,
+          1796363025863788742,
+          1796363025863788742
+        ],
+        2049,
+        2310876,
+        1796363025863788742
+      ],
+      "/home/sqarvo/work/Sqarvo-AutoDev/autodev/unit_exec.py": [
+        [
+          2049,
+          2301525,
+          7912,
+          1796353499450687535,
+          1796353499450687535
+        ],
+        2049,
+        2301525,
+        1796353499450687535
+      ],
+      "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence": [
+        2049,
+        2318672
+      ],
+      "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205": [
+        2049,
+        2581699
+      ],
+      "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill": [
+        2049,
+        2780910
+      ],
+      "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs": [
+        2049,
+        2781531
+      ],
+      "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects": [
+        2049,
+        2781545
+      ],
+      "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill-Continue": [
+        2049,
+        2781546
+      ],
+      "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill-Continue/trusted": [
+        2049,
+        2781565,
+        4096,
+        1796441442177531386,
+        1796441442177531386
+      ],
+      "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill-Continue/trusted/check.py": [
+        [
+          2049,
+          2781566,
+          349,
+          1796441442173903182,
+          1796441442177531386
+        ],
+        2049,
+        2781566,
+        1796441442177531386
+      ],
+      "/tmp": [
+        34,
+        1
+      ],
+      "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn": [
+        34,
+        2331960
+      ],
+      "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package": [
+        34,
+        2331961
+      ],
+      "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor": [
+        34,
+        2331962
+      ],
+      "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl": [
+        34,
+        2331963
+      ],
+      "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin": [
+        34,
+        2331964
+      ],
+      "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex": [
+        [
+          34,
+          2331965,
+          302638264,
+          499162500000000000,
+          1796441057320262075
+        ],
+        34,
+        2331965,
+        1796441057320262075
+      ],
+      "/usr": [
+        2049,
+        1706
+      ],
+      "/usr/bin": [
+        2049,
+        1707
+      ],
+      "/usr/bin/busctl": [
+        [
+          2049,
+          1817,
+          92776,
+          1789570531000000000,
+          1794155302570439018
+        ],
+        2049,
+        1817,
+        1794155302570439018
+      ],
+      "/usr/bin/python3": [
+        [
+          2049,
+          2024,
+          7477160,
+          1787222518000000000,
+          1794155302597439202
+        ],
+        2049,
+        2152,
+        1794155302617439338
+      ],
+      "/usr/bin/python3.14": [
+        [
+          2049,
+          2024,
+          7477160,
+          1787222518000000000,
+          1794155302597439202
+        ],
+        2049,
+        2024,
+        1794155302597439202
+      ],
+      "/usr/bin/systemd-run": [
+        [
+          2049,
+          1912,
+          97272,
+          1789570531000000000,
+          1794155302584439114
+        ],
+        2049,
+        1912,
+        1794155302584439114
+      ]
+    },
+    "tools": {
+      "/home/sqarvo/work/Sqarvo-AutoDev/autodev/native_execution.py": {
+        "path": "/home/sqarvo/work/Sqarvo-AutoDev/autodev/native_execution.py",
+        "sha256": "b989022f36824932581f717515dd7c17578627163f568dceee0bd69695e3fa8f"
+      },
+      "/home/sqarvo/work/Sqarvo-AutoDev/autodev/unit_exec.py": {
+        "path": "/home/sqarvo/work/Sqarvo-AutoDev/autodev/unit_exec.py",
+        "sha256": "818260ac790ce9a45b2e59e402e977f242aac05adbc670baea0cfc5f40e6cab8"
+      },
+      "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex": {
+        "path": "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex",
+        "sha256": "fd23df981d9e8453e0ce40dd40017ea0d171bc46d78e47dde3ce793ee31d9d63"
+      },
+      "/usr/bin/busctl": {
+        "path": "/usr/bin/busctl",
+        "sha256": "df6999b51c9f774e871065ff8e7884cd1c72a3ff6b85418fe4269734f93fd60a"
+      },
+      "/usr/bin/python3": {
+        "path": "/usr/bin/python3.14",
+        "sha256": "52e0a13e60a981d8c4b6478be2ba5176f69da07948a056bf49cf6f077e30cb41"
+      },
+      "/usr/bin/systemd-run": {
+        "path": "/usr/bin/systemd-run",
+        "sha256": "6eaf6650fc3bc07ba2fb51242d9d286e56770a2abd7306678aa22050ddf9f935"
+      }
+    }
+  },
+  "operation": "f8fc670731974428b40ae95d4cfb30d9",
+  "output_limited": false,
+  "spec_sha256": "d1c32a4f02295c50f9158fda6e4b3add099984e479d6299dbb015c9784ddd196",
+  "stdout_sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+  "systemd_sha256": "420abccaaff5764721364e269a706d582c863b18d4715cf147630833c8129bd5",
+  "termination_signals": [],
+  "watched_paths": [
+    "/",
+    "/home",
+    "/home/sqarvo",
+    "/home/sqarvo/work",
+    "/home/sqarvo/work/Sqarvo-AutoDev",
+    "/home/sqarvo/work/Sqarvo-AutoDev/autodev",
+    "/home/sqarvo/work/Sqarvo-AutoDev/autodev/native_execution.py",
+    "/home/sqarvo/work/Sqarvo-AutoDev/autodev/unit_exec.py",
+    "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence",
+    "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205",
+    "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill",
+    "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs",
+    "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects",
+    "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill-Continue",
+    "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill-Continue/trusted",
+    "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill-Continue/trusted/check.py",
+    "/tmp",
+    "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn",
+    "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package",
+    "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor",
+    "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl",
+    "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin",
+    "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex",
+    "/usr",
+    "/usr/bin",
+    "/usr/bin/busctl",
+    "/usr/bin/python3",
+    "/usr/bin/python3.14",
+    "/usr/bin/systemd-run"
+  ]
+}

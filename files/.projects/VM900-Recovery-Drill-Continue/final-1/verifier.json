@@ -1,0 +1,55 @@
+{
+  "attempt_id": "final-1",
+  "candidate_commit": "aa4dad00ab66124778bf27eb7929f11c5c232fff",
+  "candidate_sha256": "6e629a6d2b26f194a709f125d2020925c7f64ead335589d1c306db4123b36c04",
+  "candidate_tree": "2fbb5fe911c9fd8b9ba8f9597cb14ded57e677b8",
+  "checks": [
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-B",
+        "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill-Continue/trusted/check.py"
+      ],
+      "elapsed_seconds": 0.257,
+      "exit": 0,
+      "id": "behavior",
+      "kind": "assert",
+      "outcome": "PASS",
+      "reaped": true,
+      "requires_stdout_evidence": true,
+      "runner_status": "OK",
+      "stdout_evidence_matches": true,
+      "stdout_sha256": "c26de83abdc9496cd1301470918ec39ecca1cf389ef0ae1c6504da1800d1c431",
+      "unit": "autodev-p2-f8fc670731974428b40ae95d4cfb30d9.service"
+    }
+  ],
+  "contract_sha256": "d5784c0738769caaec6f26f30b55085886429bd72f13ccf2ad0c46e88222ea6a",
+  "outcome": "PASS",
+  "repository_identity": {
+    "base_commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+    "base_tree": "0beb3a878e56a9785784491aaece6291fea05875",
+    "capabilities": {},
+    "contract_sha256": "d5784c0738769caaec6f26f30b55085886429bd72f13ccf2ad0c46e88222ea6a",
+    "kind": "project",
+    "policy_digest": "43d24717d8345e311bb44134a03a4cebe60710d7fbbe9fbcaec5f3dec140daa3",
+    "policy_id": "isolated-experiment",
+    "project_id": "VM900-Recovery-Drill-Continue",
+    "project_type": "synthetic",
+    "registration_sha256": "8b26bf19585c6a3e031685b009f82d5f131b38a76a515f15c30245404de1d164",
+    "repository_id": "fixture-continue",
+    "run_id": "P3-S-91fd5cba5433c17f419363a6",
+    "source": {
+      "bundle": {
+        "sha256": "40fd81f999fe63ae7fb16338b9dbcf251b8ba49bda5ac35c80dcd15cd54c3e49",
+        "shallow_sha256": null
+      },
+      "commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+      "tree": "0beb3a878e56a9785784491aaece6291fea05875"
+    },
+    "task_id": null,
+    "trust_domain": "experiment",
+    "version": 1
+  },
+  "task_id": "VM900-Recovery-Drill-Continue"
+}
