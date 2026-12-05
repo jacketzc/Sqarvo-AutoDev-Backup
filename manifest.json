@@ -1,0 +1,12 @@
+{
+  "captured_at": 1796440964.1581688,
+  "omitted_logs": {},
+  "root": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs",
+  "runs": {
+    "P3-S-5fc717902903f7b2e3b1249b": {
+      "directory": ".projects/VM900-Recovery-Drill",
+      "kind": "project"
+    }
+  },
+  "version": 1
+}

@@ -1,0 +1,80 @@
+{
+  "allowed_paths": [
+    "payload.py",
+    "helper.py",
+    "renamed.py",
+    "old_name.py",
+    "obsolete.py"
+  ],
+  "approved_test_policies": [
+    {
+      "checks": [
+        {
+          "argv": [
+            "/usr/bin/python3",
+            "-I",
+            "-B",
+            "{trusted}/check.py"
+          ],
+          "expected_stdout": "PASS\n",
+          "id": "behavior",
+          "kind": "assert",
+          "timeout_seconds": 30
+        }
+      ],
+      "id": "behavior"
+    }
+  ],
+  "base_commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+  "forbidden_paths": [],
+  "git_policy": {
+    "local_integration": true
+  },
+  "max_agent_calls": 8,
+  "max_parallel_tasks": 1,
+  "max_plan_attempts": 2,
+  "max_project_active_seconds": 1800,
+  "max_replans": 0,
+  "max_task_active_seconds": 480,
+  "max_task_reworks": 1,
+  "max_tasks": 1,
+  "model_settings": {},
+  "project_acceptance_checks": [
+    {
+      "argv": [
+        "/usr/bin/python3",
+        "-I",
+        "-B",
+        "{trusted}/check.py"
+      ],
+      "expected_stdout": "PASS\n",
+      "id": "behavior",
+      "kind": "assert",
+      "timeout_seconds": 30
+    }
+  ],
+  "project_id": "VM900-Recovery-Drill",
+  "repository": {
+    "bundle": "source.bundle",
+    "trusted": "trusted"
+  },
+  "repository_id": "fixture",
+  "requirements": [
+    {
+      "id": "R1",
+      "paths": [
+        "payload.py",
+        "helper.py",
+        "renamed.py",
+        "old_name.py",
+        "obsolete.py"
+      ],
+      "policy_ids": [
+        "behavior"
+      ],
+      "text": "Use helper.py to supply the string offsite and have payload.label return it in uppercase. Keep the contents of old_name.py in renamed.py without changing its label, remove old_name.py and obsolete.py, and leave all source changes uncommitted for controller verification."
+    }
+  ],
+  "requirements_document": "Implement a single reviewable task. Use helper.py to supply the string offsite and have payload.label return it in uppercase. Keep the contents of old_name.py in renamed.py without changing its label, remove old_name.py and obsolete.py, and leave all source changes uncommitted for controller verification.",
+  "title": "Restore an uncommitted synthetic Python change"
+}
