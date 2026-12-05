@@ -1,2 +1,2 @@
 def value():
-    return "first"
+    return "offsite"
