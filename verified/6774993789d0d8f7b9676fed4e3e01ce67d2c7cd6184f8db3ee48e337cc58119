@@ -1,0 +1,121 @@
+{
+  "actual_execution_sha256": "25d5ea742e322e6d46184b1b784ad9613a355c2d2f4615b40e8bd3f54d69bdc0",
+  "attempt_id": "plan-1",
+  "candidate": {
+    "base_commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+    "candidate_commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+    "candidate_sha256": "fd7f59b2edf7f32954a6b4185149db97fb6a929aef19c92b357ea0388df59dcc",
+    "candidate_tree": "0beb3a878e56a9785784491aaece6291fea05875"
+  },
+  "elapsed_seconds": 13.083,
+  "exit": 0,
+  "exit_invocation": "c161e54a9bb54f4d880f46f4f220d4ca",
+  "expected_execution_sha256": "25d5ea742e322e6d46184b1b784ad9613a355c2d2f4615b40e8bd3f54d69bdc0",
+  "observed_processes": [
+    {
+      "comm": "python3",
+      "pgrp": 2672969,
+      "pid": 2672969,
+      "start_ticks": 75365825,
+      "state": "S"
+    },
+    {
+      "comm": "codex",
+      "pgrp": 2672969,
+      "pid": 2672972,
+      "start_ticks": 75365843,
+      "state": "S"
+    }
+  ],
+  "operation": "b131a7f571e44bf1818531b87cede332",
+  "output_files": {
+    "stderr": {
+      "sha256": "648996e3d9900f63790205f44a6f63e18400c41480e65b1fd5a2c1ff948468c2",
+      "size": 513
+    },
+    "stdout": {
+      "sha256": "ccc6d8922eb8e6cb0cf9e10be0956c620819a4e9d1ef5036f9dd672ab1570901",
+      "size": 1023
+    }
+  },
+  "permission_sha256": "b83aa9e492bcd0beccc437ef2863a97227535ecccd439a31ad9f6fd0262d3113",
+  "protocol": {
+    "completed_commands": [],
+    "counts": {
+      "item.completed": 3,
+      "thread.started": 1,
+      "turn.completed": 1,
+      "turn.started": 1
+    },
+    "errors": [],
+    "file_changes": [],
+    "invalid_lines": [],
+    "session_uuid": "01a2443c-3b35-70f0-bc61-2bf2e9f519ee",
+    "terminal_sequence": [
+      "thread.started",
+      "turn.started",
+      "turn.completed"
+    ],
+    "usage": [
+      {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 26624,
+        "input_tokens": 40432,
+        "output_tokens": 168,
+        "reasoning_output_tokens": 0
+      }
+    ]
+  },
+  "reaped": true,
+  "remaining": [],
+  "repository_identity": {
+    "base_commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+    "base_tree": "0beb3a878e56a9785784491aaece6291fea05875",
+    "capabilities": {},
+    "contract_sha256": "a0874a82a287281ef385e31f50f9f60ca7c9f6d8802a33bdaafb30ebbdfb52ae",
+    "kind": "project",
+    "policy_digest": "43d24717d8345e311bb44134a03a4cebe60710d7fbbe9fbcaec5f3dec140daa3",
+    "policy_id": "isolated-experiment",
+    "project_id": "VM900-Recovery-Drill",
+    "project_type": "synthetic",
+    "registration_sha256": "de9143f39534410bac43de47366f6dfde22fda293d874b420d9b21852a64e24b",
+    "repository_id": "fixture",
+    "run_id": "P3-S-5fc717902903f7b2e3b1249b",
+    "source": {
+      "bundle": {
+        "sha256": "40fd81f999fe63ae7fb16338b9dbcf251b8ba49bda5ac35c80dcd15cd54c3e49",
+        "shallow_sha256": null
+      },
+      "commit": "34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+      "tree": "0beb3a878e56a9785784491aaece6291fea05875"
+    },
+    "task_id": null,
+    "trust_domain": "experiment",
+    "version": 1
+  },
+  "status": "OK",
+  "stderr_path": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill/operations/b131a7f571e44bf1818531b87cede332/stderr",
+  "stdout_path": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill/operations/b131a7f571e44bf1818531b87cede332/stdout",
+  "stdout_sha256": "ccc6d8922eb8e6cb0cf9e10be0956c620819a4e9d1ef5036f9dd672ab1570901",
+  "systemd": {
+    "cgroup": "/user.slice/user-1000.slice/user@1000.service/app.slice/autodev-p2-b131a7f571e44bf1818531b87cede332.service",
+    "members": [],
+    "populated": false,
+    "state": {
+      "ActiveExitTimestampMonotonic": "0",
+      "ActiveState": "inactive",
+      "ControlGroup": "",
+      "Description": "autodev-p2-b131a7f571e44bf1818531b87cede332.service",
+      "ExecMainCode": "0",
+      "ExecMainStartTimestampMonotonic": "0",
+      "ExecMainStatus": "0",
+      "InvocationID": "",
+      "LoadState": "not-found",
+      "MainPID": "0",
+      "Result": "success"
+    }
+  },
+  "trigger": null,
+  "unit": "autodev-p2-b131a7f571e44bf1818531b87cede332.service",
+  "working_directory": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill/repo/snapshot-34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d"
+}

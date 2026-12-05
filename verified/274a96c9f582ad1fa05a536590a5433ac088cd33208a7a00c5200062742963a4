@@ -1,0 +1,93 @@
+{
+  "argv": [
+    "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex",
+    "-a",
+    "never",
+    "exec",
+    "--ignore-user-config",
+    "--ignore-rules",
+    "--json",
+    "-c",
+    "default_permissions=\"manager\"",
+    "-c",
+    "permissions.manager.filesystem={\":minimal\"=\"read\", \"/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex\"=\"read\", \"/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill/repo/snapshot-34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d\"=\"read\", \"/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill/plan-1/public\"=\"read\"}",
+    "-c",
+    "permissions.manager.network.enabled=false",
+    "--disable",
+    "apps",
+    "--disable",
+    "plugins",
+    "-c",
+    "web_search=\"disabled\"",
+    "-c",
+    "allow_login_shell=false",
+    "-c",
+    "shell_environment_policy.inherit=\"none\"",
+    "-c",
+    "shell_environment_policy.set.PATH=\"/usr/bin:/bin\"",
+    "-c",
+    "shell_environment_policy.set.PYTHONDONTWRITEBYTECODE=\"1\"",
+    "--ephemeral",
+    "--output-schema",
+    "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill/plan-1/plan-schema.json",
+    "You are the read-only planning Manager. Use a shell tool to read the actual repository files and read authorization.json in /home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill/plan-1/public. The authorization contains requirements, exact path and test policy mappings, budget ceilings, and any prior tasks. Decompose into concrete independently testable code tasks with explicit dependencies based on actual interfaces. Where tasks are independent keep them on separate branches of the DAG and join their dependencies where required. For each task choose exactly the policy IDs required by its requirements; choose at least one of its authorized paths. Never invent permissions, shell commands, or Git operations. Preserve every prior task byte-for-byte on a replan, and make new tasks depend on all prior tasks. Use sensible bounded budgets (at least 2 agent calls per task). If authorization is materially ambiguous, return an empty task list so the controller blocks rather than guessing. Return only the plan schema JSON."
+  ],
+  "cwd": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill/repo/snapshot-34bd15b8c1c3ff23ec5209ed85b1689f6fe2be6d",
+  "env": {
+    "DBUS_SESSION_BUS_ADDRESS": "unix:path=/run/user/1000/bus",
+    "GIT_CONFIG_GLOBAL": "/dev/null",
+    "GIT_CONFIG_NOSYSTEM": "1",
+    "GIT_TERMINAL_PROMPT": "0",
+    "HOME": "/home/sqarvo",
+    "LANG": "C.UTF-8",
+    "LC_ALL": "C.UTF-8",
+    "LOGNAME": "sqarvo",
+    "PATH": "/usr/bin:/bin",
+    "PYTHONDONTWRITEBYTECODE": "1",
+    "USER": "sqarvo",
+    "XDG_RUNTIME_DIR": "/run/user/1000"
+  },
+  "id": "b131a7f571e44bf1818531b87cede332",
+  "resources": {
+    "files": {
+      "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill/plan-1/plan-schema.json": {
+        "path": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill/plan-1/plan-schema.json",
+        "sha256": "9ccc851f4676bddcfa364f083cd890f53b7e0112ba796e9d58439d5bb2a7f7e0"
+      },
+      "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex": {
+        "path": "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex",
+        "sha256": "fd23df981d9e8453e0ce40dd40017ea0d171bc46d78e47dde3ce793ee31d9d63"
+      }
+    },
+    "fixtures": {
+      "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill/plan-1/public": "f15c81bedbd1dfe72294957e3d0c4831be08b763c73f61593daf06158f2155c3"
+    },
+    "output_schema": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs/.projects/VM900-Recovery-Drill/plan-1/plan-schema.json"
+  },
+  "tools": {
+    "/home/sqarvo/work/Sqarvo-AutoDev/autodev/native_execution.py": {
+      "path": "/home/sqarvo/work/Sqarvo-AutoDev/autodev/native_execution.py",
+      "sha256": "b989022f36824932581f717515dd7c17578627163f568dceee0bd69695e3fa8f"
+    },
+    "/home/sqarvo/work/Sqarvo-AutoDev/autodev/unit_exec.py": {
+      "path": "/home/sqarvo/work/Sqarvo-AutoDev/autodev/unit_exec.py",
+      "sha256": "818260ac790ce9a45b2e59e402e977f242aac05adbc670baea0cfc5f40e6cab8"
+    },
+    "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex": {
+      "path": "/tmp/sqarvo-autodev-pinned-codex.Yv8EF5Nn/package/vendor/x86_64-unknown-linux-musl/bin/codex",
+      "sha256": "fd23df981d9e8453e0ce40dd40017ea0d171bc46d78e47dde3ce793ee31d9d63"
+    },
+    "/usr/bin/busctl": {
+      "path": "/usr/bin/busctl",
+      "sha256": "df6999b51c9f774e871065ff8e7884cd1c72a3ff6b85418fe4269734f93fd60a"
+    },
+    "/usr/bin/python3": {
+      "path": "/usr/bin/python3.14",
+      "sha256": "52e0a13e60a981d8c4b6478be2ba5176f69da07948a056bf49cf6f077e30cb41"
+    },
+    "/usr/bin/systemd-run": {
+      "path": "/usr/bin/systemd-run",
+      "sha256": "6eaf6650fc3bc07ba2fb51242d9d286e56770a2abd7306678aa22050ddf9f935"
+    }
+  }
+}
