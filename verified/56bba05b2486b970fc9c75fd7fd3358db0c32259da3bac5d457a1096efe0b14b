@@ -1,0 +1,34 @@
+{
+  "plan_version": 1,
+  "project_id": "VM900-Recovery-Drill-Continue",
+  "tasks": [
+    {
+      "acceptance_policy_ids": [
+        "behavior"
+      ],
+      "allowed_paths": [
+        "payload.py",
+        "helper.py",
+        "renamed.py",
+        "old_name.py",
+        "obsolete.py"
+      ],
+      "deliverables": [
+        "helper.py supplies the lowercase string offsite.",
+        "Calling payload.label() without arguments returns OFFSITE using the value supplied by helper.py.",
+        "renamed.py has the exact original contents of old_name.py, including its LABEL value.",
+        "old_name.py and obsolete.py are absent, and all source changes are uncommitted for controller verification."
+      ],
+      "dependencies": [],
+      "description": "In one reviewable change, add helper.py as the source of the string offsite and update the existing zero-argument payload.label() to uppercase the supplied value. Move old_name.py to renamed.py with its contents intact, remove obsolete.py, and leave the source changes uncommitted.",
+      "max_active_seconds": 300,
+      "max_agent_calls": 4,
+      "max_reworks": 1,
+      "requirement_ids": [
+        "R1"
+      ],
+      "task_id": "T1",
+      "title": "Update the payload label and fixture files"
+    }
+  ]
+}

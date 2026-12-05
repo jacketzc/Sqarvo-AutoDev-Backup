@@ -1,0 +1,87 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "plan_version": {
+      "type": "integer"
+    },
+    "project_id": {
+      "type": "string"
+    },
+    "tasks": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "acceptance_policy_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "allowed_paths": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "deliverables": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "dependencies": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "description": {
+            "type": "string"
+          },
+          "max_active_seconds": {
+            "type": "integer"
+          },
+          "max_agent_calls": {
+            "type": "integer"
+          },
+          "max_reworks": {
+            "type": "integer"
+          },
+          "requirement_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "task_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "task_id",
+          "title",
+          "description",
+          "dependencies",
+          "requirement_ids",
+          "allowed_paths",
+          "deliverables",
+          "acceptance_policy_ids",
+          "max_reworks",
+          "max_agent_calls",
+          "max_active_seconds"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "project_id",
+    "plan_version",
+    "tasks"
+  ],
+  "type": "object"
+}

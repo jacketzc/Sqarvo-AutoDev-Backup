@@ -1,11 +1,15 @@
 {
-  "captured_at": 1796441279.385419,
+  "captured_at": 1796441308.4683142,
   "omitted_logs": {
     "P3-S-5fc717902903f7b2e3b1249b": [
       "operations/b131a7f571e44bf1818531b87cede332/stderr",
       "operations/b131a7f571e44bf1818531b87cede332/stdout",
       "operations/c6a8264deff444c283b8f56f893f5c78/stderr",
       "operations/c6a8264deff444c283b8f56f893f5c78/stdout"
+    ],
+    "P3-S-91fd5cba5433c17f419363a6": [
+      "operations/c6551974909e4a808306c238c47c1909/stderr",
+      "operations/c6551974909e4a808306c238c47c1909/stdout"
     ]
   },
   "root": "/home/sqarvo/work/Sqarvo-AutoDev/p4-simplify-evidence/deployment-20261205/remote-drill/runs",

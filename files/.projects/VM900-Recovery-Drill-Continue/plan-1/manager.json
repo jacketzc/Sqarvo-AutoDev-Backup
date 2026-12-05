@@ -1,0 +1,15 @@
+{
+  "model_setting": "Codex CLI default",
+  "plan_sha256": "56bba05b2486b970fc9c75fd7fd3358db0c32259da3bac5d457a1096efe0b14b",
+  "raw_operation": "c6551974909e4a808306c238c47c1909",
+  "session_uuid": "01a2443e-afa1-79d1-87e4-4e55be953d6d",
+  "usage": [
+    {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 27648,
+      "input_tokens": 42447,
+      "output_tokens": 457,
+      "reasoning_output_tokens": 0
+    }
+  ]
+}
